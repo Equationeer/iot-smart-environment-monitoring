@@ -1,5 +1,7 @@
 # IoT-Based Smart Environment Monitoring and Data Analysis System
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=streamlit)](https://iot-smart-environment-monitoring-b88tnyswbpseq2ezbedrcz.streamlit.app/)
+
 A beginner-friendly, college-level Python & Data Analysis project that simulates an IoT environmental monitoring node collecting **Temperature (°C)**, **Humidity (%)**, and **Air Quality (Simulated AQI)** readings. The project demonstrates the complete workflow from simulated sensor ingestion and CSV storage to data cleaning, exploratory data analysis (EDA), Matplotlib/Seaborn visualization, and an interactive Streamlit dashboard.
 
 > **Important Simulation Notice:**
